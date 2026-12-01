@@ -12,6 +12,7 @@ workshop="$claude/agent-workshop"
 mkdir -p "$agents_dir" "$workshop/mascots"
 cp agents/*.md "$agents_dir/"
 cp mascots/*.svg "$workshop/mascots/"
+mkdir -p "$workshop/teams" && cp teams/*.md "$workshop/teams/"
 # Lets viewers (such as the Agent Gauge widget) find the library and its mascots.
 pwd > "$workshop/source.txt"
 

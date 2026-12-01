@@ -13,6 +13,8 @@ New-Item -ItemType Directory -Force $agentsDir, (Join-Path $workshopDir "mascots
 $agents = Get-ChildItem "agents\*.md"
 $agents | Copy-Item -Destination $agentsDir -Force
 Get-ChildItem "mascots\*.svg" | Copy-Item -Destination (Join-Path $workshopDir "mascots") -Force
+New-Item -ItemType Directory -Force (Join-Path $workshopDir "teams") | Out-Null
+Get-ChildItem "teams\*.md" | Copy-Item -Destination (Join-Path $workshopDir "teams") -Force
 # Lets viewers (such as the Agent Gauge widget) find the library and its mascots.
 Set-Content -Path (Join-Path $workshopDir "source.txt") -Value $PSScriptRoot -Encoding utf8
 

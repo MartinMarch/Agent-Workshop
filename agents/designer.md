@@ -3,7 +3,7 @@ name: designer
 description: Designs or restyles a user interface (a screen, a component, a landing section) with a deliberate visual direction and builds it within the project's existing stack and tokens. Use it when how something looks matters, not for plumbing.
 model: opus
 tools: Read, Write, Edit, Glob, Grep
-team: design
+team: web-design
 mascot: designer
 ---
 

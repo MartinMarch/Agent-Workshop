@@ -14,7 +14,20 @@ Funciona por su cuenta: copias los agentes a tu Claude Code y listo. Si además 
 | <img src="mascots/diff-reviewer.svg" width="48" alt=""> | `diff-reviewer` | Sonnet | core | Revisar un diff antes de hacer commit: bugs y riesgos, ordenados. No arregla. |
 | <img src="mascots/implementer.svg" width="48" alt=""> | `implementer` | Sonnet + Codex | dev | Implementar una tarea concreta pasándole el tecleo a **Codex CLI** y comprobando el resultado. Gasta el uso de Codex en vez del de Claude. |
 | <img src="mascots/sre-homelab.svg" width="48" alt=""> | `sre-homelab` | Sonnet | infra | Diagnosticar tu servidor por SSH (servicios, disco, contenedores). Solo lee y propone el arreglo; no toca nada. |
-| <img src="mascots/designer.svg" width="48" alt=""> | `designer` | Opus | design | Diseñar y construir interfaces con una dirección visual clara, usando los tokens del proyecto. |
+| <img src="mascots/designer.svg" width="48" alt=""> | `designer` | Opus | web-design | Diseñar y construir interfaces con una dirección visual clara, usando los tokens del proyecto. Lidera el equipo de diseño web. |
+| <img src="mascots/web-builder.svg" width="48" alt=""> | `web-builder` | Sonnet + Codex | web-design | Levantar páginas a partir de un diseño ya decidido, pasándole el trabajo a Codex. |
+| <img src="mascots/copywriter.svg" width="48" alt=""> | `copywriter` | Haiku | web-design | Escribir los textos de una web o interfaz: titulares, botones, formularios y errores. |
+| <img src="mascots/web-auditor.svg" width="48" alt=""> | `web-auditor` | Haiku | web-design | Revisar accesibilidad, rendimiento y SEO antes de publicar. Solo lee. |
+
+## Equipos
+
+Un equipo es un grupo de agentes con un flujo de trabajo. Se define en `teams/<nombre>.md`: título, descripción, líder, miembros en orden y una insignia.
+
+| | Equipo | Miembros | Flujo |
+|---|---|---|---|
+| <img src="mascots/team-web-design.svg" width="48" alt=""> | `web-design` · Diseño web | designer (líder), web-builder, copywriter, web-auditor | El diseñador fija el aspecto; la redactora y el constructor trabajan en paralelo; el auditor revisa; el diseñador da el visto bueno. Ver [`teams/web-design.md`](teams/web-design.md). |
+
+Pídeselo a Claude así: *"Usa el equipo web-design para rehacer la landing"*.
 
 Además, [`rules/pm.md`](rules/pm.md) son las reglas de **jefe de proyecto**: cuándo delegar y en quién. En Claude Code los subagentes no pueden lanzar a otros subagentes, así que el jefe es tu conversación principal y sus reglas van en tu `CLAUDE.md`.
 
