@@ -4,6 +4,8 @@ Una biblioteca pequeña de subagentes para **Claude Code**, pensada para gastar 
 
 Funciona por su cuenta: copias los agentes a tu Claude Code y listo. Si además usas [Agent Gauge](https://github.com/MartinMarch/claudecode-codex-widgetUsage), el widget los muestra con su mascota, por equipos y con cuánto gasta cada uno.
 
+<p align="center"><img src="workshop.png" alt="Los agentes vistos en Agent Gauge: por equipos, con su mascota, modelo, herramienta y consumo" width="760"></p>
+
 ## Los agentes
 
 | | Agente | Modelo | Equipo | Para qué |
